@@ -8,3 +8,8 @@ vendor/
 *.pem
 extensiones/vendor/
 vendor/
+/vendor/
+/extensiones/vendor/
+*.pem
+*.key
+*.p12
