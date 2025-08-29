@@ -3,3 +3,8 @@
 *.pem
 extensiones/vendor/
 vendor/
+
+# Claves y vendors
+*.pem
+extensiones/vendor/
+vendor/
