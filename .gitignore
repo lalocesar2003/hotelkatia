@@ -1,0 +1,5 @@
+
+# Ignorar claves y vendors
+*.pem
+extensiones/vendor/
+vendor/
